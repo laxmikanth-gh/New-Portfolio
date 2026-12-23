@@ -1,0 +1,27 @@
+# Danam Laxmikanth
+
+> Danam Laxmikanth is a full-stack developer in Hyderabad, India, and the founder of L&S Technologies. His work includes hospitality websites, WhatsApp automation, QR tools and machine learning.
+
+## Profile
+
+- [Portfolio](https://newportfolio-nine-beta.vercel.app/)
+- [Background and experience](https://newportfolio-nine-beta.vercel.app/#about)
+- [Questions about Danam and L&S Technologies](https://newportfolio-nine-beta.vercel.app/#questions)
+- [LinkedIn, Laxmikanth Danam](https://www.linkedin.com/in/laxmikanthdanam/)
+- [GitHub, laxmikanth-gh](https://github.com/laxmikanth-gh)
+
+## Projects
+
+- [MSN Resorts & Convention](https://newportfolio-nine-beta.vercel.app/projects/msn-resorts.html) — Resort guest website
+- [Vishwaksen Retreat & Convention](https://newportfolio-nine-beta.vercel.app/projects/vishwaksen-retreat-convention.html) — Wedding venue website
+- [Aara Crescent](https://newportfolio-nine-beta.vercel.app/projects/aara-crescent.html) — Private villa website
+- [MSN WhatsApp Assistant](https://newportfolio-nine-beta.vercel.app/projects/msn-whatsapp-automation.html) — Multilingual automation
+- [MSN QR Review System](https://newportfolio-nine-beta.vercel.app/projects/msn-qr-reviews.html) — Guest feedback and directions
+- [In-Room QR Ordering](https://newportfolio-nine-beta.vercel.app/projects/qr-room-service-prototype.html) — Interactive prototype for 30 rooms with simulated payments
+- [Flavorsify](https://newportfolio-nine-beta.vercel.app/projects/flavorsify.html) — Import and export catalogue
+- [Embroidery Store](https://newportfolio-nine-beta.vercel.app/projects/embroidery-store.html) — E-commerce website
+- [Fall Detection System](https://newportfolio-nine-beta.vercel.app/projects/fall-detection-system.html) — Machine learning
+- [AI Interview Analyzer](https://newportfolio-nine-beta.vercel.app/projects/ai-interview-analyzer.html) — Natural language processing
+- [Traffic Monitoring System](https://newportfolio-nine-beta.vercel.app/projects/traffic-monitoring.html) — Computer vision
+- [NIFTY Index Historical EDA](https://newportfolio-nine-beta.vercel.app/projects/nifty-historical-data.html) — Data analysis
+- [IoT Air Pollution Monitoring](https://newportfolio-nine-beta.vercel.app/projects/iot-air-monitoring.html) — Internet of Things

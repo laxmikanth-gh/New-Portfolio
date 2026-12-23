@@ -1,288 +1,462 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Danam Laxmikanth | ML & Data Science · MERN Full-Stack Developer</title>
+<title>Danam Laxmikanth | Founder of L&amp;S Technologies</title>
+<meta name="description" content="Danam Laxmikanth is the founder of L&amp;S Technologies and a full-stack developer in Hyderabad. Explore his resort websites, WhatsApp automation and AI projects.">
+<link rel="canonical" href="https://newportfolio-nine-beta.vercel.app/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f3f6fc;--surface:rgba(255,255,255,.72);--text:#0a1430;--muted:#4b5b7c;--line:rgba(10,20,48,.12);--a:#1d5fd6;--a2:#b4730f;--glow:rgba(29,95,214,.28);--blob1:#9bbcff;--blob2:#ffd89a;--blob3:#b9c8ff;
---display:'Plus Jakarta Sans',system-ui,sans-serif;--sans:'Inter',system-ui,-apple-system,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050914;--surface:rgba(16,24,46,.62);--text:#eef2fb;--muted:#9aa8c6;--line:rgba(150,172,225,.17);--a:#5b9dff;--a2:#f2b84b;--glow:rgba(91,157,255,.35);--blob1:#1b3d8f;--blob2:#6b4a12;--blob3:#16286b}}
-:root[data-theme="dark"]{--bg:#050914;--surface:rgba(16,24,46,.62);--text:#eef2fb;--muted:#9aa8c6;--line:rgba(150,172,225,.17);--a:#5b9dff;--a2:#f2b84b;--glow:rgba(91,157,255,.35);--blob1:#1b3d8f;--blob2:#6b4a12;--blob3:#16286b}
-html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
-*{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);overflow-x:hidden;transition:background .5s}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
-a{color:inherit}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.12}
-.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
-.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:46vw;height:46vw;background:var(--blob1);top:-12vw;left:-8vw}
-.aurora i:nth-child(2){width:38vw;height:38vw;background:var(--blob2);bottom:-10vw;right:-6vw;animation-duration:28s;animation-delay:-8s}
-.aurora i:nth-child(3){width:32vw;height:32vw;background:var(--blob3);top:35%;left:40%;animation-duration:34s;animation-delay:-15s}
-@keyframes drift{to{transform:translate(8vw,6vw) scale(1.25)}}
-#net{position:fixed;inset:0;z-index:-1;pointer-events:none}
-.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:62px}
-nav b{font:800 1.05rem var(--display);white-space:nowrap}
-nav .links{display:flex;gap:.3rem;overflow-x:auto;font-size:.9rem}
-nav .links a{text-decoration:none;color:var(--muted);padding:.35rem .8rem;border-radius:99px;white-space:nowrap;transition:.3s}
-nav .links a:hover,nav .links a.on{color:var(--text);background:var(--line)}
-#bar{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--a),var(--a2));box-shadow:0 0 12px var(--glow)}
-#theme{background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;width:36px;height:36px;cursor:pointer;flex:none;transition:.4s}
-#theme:hover{transform:rotate(180deg) scale(1.1)}
-section{padding:5rem 0}
-h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin-bottom:.6rem;display:inline-block;position:relative}
-h2::after{content:"";display:block;height:3px;width:0;margin-top:.5rem;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--a2));transition:width 1s .3s cubic-bezier(.16,1,.3,1)}
-h2.in::after{width:60%}
-.lead{color:var(--muted);max-width:62ch;margin:.4rem 0 2rem}
-.hero{min-height:calc(100vh - 62px);display:flex;align-items:center;padding:3rem 0}
-.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:center}
-.badge{display:inline-flex;gap:.6rem;align-items:center;font-size:.85rem;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:.35rem 1rem;border-radius:99px;margin-bottom:1.3rem;backdrop-filter:blur(8px)}
-.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
-h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin-bottom:1rem}
-h1 .w{display:inline-block;animation:zin .9s cubic-bezier(.16,1,.3,1) backwards;animation-delay:calc(var(--i)*.09s + .2s)}
-h1 .g{background:linear-gradient(100deg,var(--a),var(--a2),var(--a));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:zin .9s cubic-bezier(.16,1,.3,1) backwards,shine 6s linear infinite;animation-delay:calc(var(--i)*.09s + .2s),0s}
-@keyframes shine{to{background-position:200% center}}
-@keyframes zin{from{opacity:0;transform:scale(.6) translateY(30px)}}
-.role{font:700 1.3rem var(--display);height:2rem;margin-bottom:1rem;color:var(--a2)}
-.role::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite;color:var(--a)}
-@keyframes blink{50%{opacity:0}}
-.hero p.in{color:var(--muted);font-size:1.08rem;max-width:56ch}
-.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0}
-.btn{display:inline-block;padding:.8rem 1.6rem;border-radius:12px;text-decoration:none;font:700 .95rem var(--display);background:linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 60%,var(--a2)));color:#fff;box-shadow:0 8px 24px var(--glow);transition:.35s}
-.btn:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 14px 34px var(--glow)}
-.btn.alt{background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:none}
-.stats{display:flex;gap:2.2rem;flex-wrap:wrap}
-.stats b{display:block;font:800 2rem var(--display)}.stats span{font-size:.82rem;color:var(--muted)}
-.ph{position:relative;width:min(300px,72vw);aspect-ratio:1;justify-self:center;animation:zin 1.2s .3s cubic-bezier(.16,1,.3,1) backwards,float 7s ease-in-out infinite 1.5s}
-.ph::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(from 0deg,var(--a),var(--a2),transparent 55%,var(--a));animation:spin 8s linear infinite;filter:drop-shadow(0 0 18px var(--glow))}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--bg);transition:transform .8s}
-.ph:hover img{transform:scale(1.07)}
-.ph .fl{position:absolute;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(10px);padding:.5rem .9rem;border-radius:12px;font-size:.78rem;box-shadow:0 8px 24px rgba(0,0,0,.18);animation:float 5s ease-in-out infinite}
-.fl b{display:block;font:800 .95rem var(--display);color:var(--a)}
-.fl.l1{top:2%;right:-12%}.fl.l2{bottom:4%;left:-14%;animation-delay:-2.5s}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes float{50%{transform:translateY(-12px)}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;perspective:1200px}
-.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.5rem;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;transition:transform .4s cubic-bezier(.16,1,.3,1),border-color .3s,box-shadow .3s;height:100%}
-.card::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0),var(--glow),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
-.card:hover{border-color:var(--a);box-shadow:0 16px 40px var(--glow)}
-.card:hover::after{opacity:.7}
-.dm:hover{transform:translateY(-6px) scale(1.03)}
-.card h3{font-size:1.1rem;margin-bottom:.45rem}.card p{color:var(--muted);font-size:.93rem}
-.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-weight:800;margin-bottom:.9rem;transition:transform .5s}
-.dm:hover .ico{transform:rotate(-8deg) scale(1.15)}
-.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
-.chip{font:600 .88rem var(--display);padding:.5rem 1.2rem;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;transition:.3s}
-.chip:hover{transform:scale(1.06);color:var(--text)}
-.chip[aria-selected="true"]{color:#fff;background:linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 55%,var(--a2)));border-color:transparent;box-shadow:0 6px 18px var(--glow)}
-.pc{position:relative}
-.ti{display:flex;flex-direction:column;gap:.65rem;transition:transform .15s ease-out,border-color .3s,box-shadow .3s}
-.ti small{color:var(--a2);font-size:.78rem;font-weight:600}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.tag{font-size:.75rem;padding:.22rem .7rem;border-radius:99px;background:var(--line);color:var(--text)}
-.tog{background:none;border:0;color:var(--a);font:700 .88rem var(--display);cursor:pointer;text-align:left;padding:0;margin-top:.2rem}
-.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.16,1,.3,1)}
-.more>div{overflow:hidden}.open .more{grid-template-rows:1fr}
-.more p{padding-top:.4rem}
-.met{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:.8rem}.met span{font-size:.75rem;border-left:2px solid var(--a2);padding-left:.55rem;color:var(--muted)}.met b{display:block;color:var(--text);font-size:.9rem}
-.mq{overflow:hidden;margin:0 -1.25rem 1.8rem;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.mq div{display:flex;gap:.7rem;width:max-content;animation:mq 38s linear infinite;padding:.35rem 0}
-.mq.rev div{animation-direction:reverse;animation-duration:44s}
-.mq:hover div{animation-play-state:paused}
-.mq span{font:600 .9rem var(--display);padding:.55rem 1.2rem;border-radius:99px;background:var(--surface);border:1px solid var(--line);white-space:nowrap;transition:.3s}
-.mq span:hover{border-color:var(--a);color:var(--a);transform:scale(1.12)}
-@keyframes mq{to{transform:translateX(-50%)}}
-.tl{position:relative;margin-left:.5rem;padding-left:1.8rem;display:grid;gap:1.3rem;--p:0}
-.tl::before,.tl::after{content:"";position:absolute;left:0;top:0;width:2px;border-radius:2px}
-.tl::before{bottom:0;background:var(--line)}
-.tl::after{height:calc(var(--p)*100%);background:linear-gradient(var(--a),var(--a2));box-shadow:0 0 14px var(--glow)}
-.tl article{position:relative}
-.tl article::before{content:"";position:absolute;left:-2.18rem;top:1.6rem;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--a)}
-.tl article.in::before{animation:node 2.4s infinite}
-.tl article.r::before{border-color:var(--a2)}
-@keyframes node{0%{box-shadow:0 0 0 0 var(--glow)}100%{box-shadow:0 0 0 12px transparent}}
-.tl time{font-size:.8rem;color:var(--a2);font-weight:700}.tl h3{font-size:1.12rem;margin:.2rem 0}.tl em{font-style:normal;color:var(--a);font-size:.92rem;font-weight:500}
-.tl ul{margin:.5rem 0 0 1.1rem;color:var(--muted);font-size:.92rem}
-.cl{display:grid;gap:.9rem;max-width:520px}
-.cl a{display:flex;align-items:center;gap:.9rem;padding:1rem 1.2rem;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none;backdrop-filter:blur(10px);transition:.35s}
-.cl a:hover{transform:translateX(8px) scale(1.02);border-color:var(--a);box-shadow:0 10px 28px var(--glow)}
-.cl a b{font-family:var(--display);min-width:78px;color:var(--a)}
-footer{border-top:1px solid var(--line);padding:2rem 0;text-align:center;color:var(--muted);font-size:.88rem}
-[hidden]{display:none!important}
-button.btn{border:0;cursor:pointer;font:700 .95rem var(--display)}
-button.btn.alt{border:1px solid var(--line)}
-.cl button{display:flex;align-items:center;gap:.9rem;padding:1rem 1.2rem;border-radius:14px;background:var(--surface);border:1px solid var(--line);color:var(--text);font:400 1rem var(--sans);text-align:left;cursor:pointer;backdrop-filter:blur(10px);transition:.35s}
-.cl button:hover{transform:translateX(8px) scale(1.02);border-color:var(--a);box-shadow:0 10px 28px var(--glow)}
-.cl button b{font-family:var(--display);min-width:78px;color:var(--a)}
-.rv{opacity:0}
-.rv.in{opacity:1;animation:zoom .9s var(--d,0s) cubic-bezier(.16,1,.3,1) backwards}
-@keyframes zoom{from{opacity:0;transform:scale(.86) translateY(36px)}}
-@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;text-align:left}.ph{order:-1;width:210px}.fl.l1{right:-4%}.fl.l2{left:-4%}nav b{display:none}}
-@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1}}
-</style>
-</head>
-<body>
-<div class="aurora"><i></i><i></i><i></i></div><canvas id="net"></canvas>
-<nav><div class="wrap"><b>Danam Laxmikanth</b>
-<div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div>
-<button id="theme" aria-label="Toggle light and dark theme">◐</button></div><div id="bar"></div></nav>
-
-<header class="hero" id="top"><div class="wrap">
-<div>
-<span class="badge">Open to internships & freelance work</span>
-<h1 id="h1"></h1>
-<div class="role" id="role" aria-live="off"></div>
-<p class="in">I'm Danam Laxmikanth. I build ML, computer vision and IoT systems with 98%+ accuracy in Python, and production web apps with React, Node.js, Express and MongoDB, including a live e-commerce site for a real client.</p>
-<div class="btns"><a class="btn" href="#projects">View projects</a><a class="btn alt" href="resumes/Danam_Laxmikanth_ML_Resume.pdf" download>↓ ML resume (PDF)</a><a class="btn alt" href="resumes/Danam_Laxmikanth_MERN_Resume.pdf" download>↓ MERN resume (PDF)</a></div>
-<div class="stats">
-<div><b data-to="98" data-s="%">0</b><span>Model accuracy</span></div>
-<div><b data-to="7">0</b><span>Projects built</span></div>
-<div><b data-to="2">0</b><span>Internships</span></div>
-<div><b>Live</b><span>Client site deployed</span></div></div>
-</div>
-<div class="ph"><img alt="Danam Laxmikanth" src="assets/profile.jpg"><div class="fl l1"><b>98%</b>Fall detection</div><div class="fl l2"><b>Live</b>MERN client site</div></div>
-</div></header>
-
-<section id="about"><div class="wrap">
-<h2 class="rv">About</h2>
-<p class="lead rv">B.Tech student in Computer Science (Data Science), expected Aug 2027. I build both sides of a product: ML, deep learning and IoT systems, and full-stack MERN applications taken from first build to deployment.</p>
-<div class="grid" id="domains"></div>
-</div></section>
-
-<section id="projects"><div class="wrap">
-<h2 class="rv">Projects</h2>
-<p class="lead rv">Seven projects across ML and full-stack. Open one for details.</p>
-<div class="filters rv" role="tablist" aria-label="Filter projects"></div>
-<div class="grid" id="plist"></div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-<h2 class="rv">Skills</h2>
-<p class="lead rv">ML and data tooling alongside the full MERN stack.</p>
-<div class="mq rv"><div id="m1"></div></div><div class="mq rev rv"><div id="m2"></div></div>
-<div class="grid" id="slist"></div>
-</div></section>
-
-<section id="experience"><div class="wrap">
-<h2 class="rv">Education & experience</h2>
-<p class="lead rv">Most recent first.</p>
-<div class="tl" id="tl"></div>
-</div></section>
-
-<section id="certs"><div class="wrap">
-<h2 class="rv">Certifications</h2>
-<div class="grid" id="clist" style="margin-top:1.5rem"></div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-<h2 class="rv">Contact</h2>
-<p class="lead rv">Open to internships and entry-level roles in ML, data science and MERN development, and to freelance web projects.</p>
-<div class="cl">
-<a class="rv" href="resumes/Danam_Laxmikanth_ML_Resume.pdf" download><b>Resume</b>ML & Data Science (PDF)</a>
-<a class="rv" href="resumes/Danam_Laxmikanth_MERN_Resume.pdf" download><b>Resume</b>MERN Full-Stack (PDF)</a>
-<a class="rv" href="mailto:laxmikanthbunny19@gmail.com"><b>Email</b>laxmikanthbunny19@gmail.com</a>
-<a class="rv" href="tel:+917780646402"><b>Phone</b>+91 77806 46402</a>
-<a class="rv" href="https://github.com/laxmikanth-gh" target="_blank" rel="noopener"><b>GitHub</b>laxmikanth-gh</a>
-<a class="rv" href="https://linkedin.com/in/laxmikanth-danam" target="_blank" rel="noopener"><b>LinkedIn</b>laxmikanth-danam</a>
-</div></div></section>
-<footer>© 2026 Danam Laxmikanth · Hyderabad, India</footer>
-
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const el=h=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild};
-const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const DOMAINS=[["CV","Computer Vision","Real-time object tracking, vehicle detection and speed estimation with YOLOv5 and OpenCV."],["ML","Machine Learning","High-accuracy predictive models and ensembles (XGBoost, Random Forest)."],["IoT","IoT & Edge","Raspberry Pi, GPIO and DHT11 sensors for real-time environment telemetry."],["DS","Defense Systems Analysis","Sensor and test datasets at DRDL (DRDO), supporting structured reporting."],["FS","Full-Stack Web (MERN)","React front-ends and Node/Express REST APIs on MongoDB Atlas, with admin panels and full CRUD."],["CD","Deployment & Integrations","Vercel + Render deployments, Cloudinary images, WhatsApp enquiry and ordering flows."]];
-const PROJECTS=[
-{g:'ml',t:'Fall Detection System',c:'Machine Learning',d:'Fall detection from accelerometer and gyroscope data. Ensembled Decision Tree, Random Forest and XGBoost on MobiFall for 98% accuracy, cut false positives by 15%, and added Email, Telegram and WhatsApp alerts.',m:[['Accuracy','98.0%'],['False positives','−15%'],['Alerts','Multi-channel']],k:['Python','scikit-learn','XGBoost','Random Forest']},
-{g:'ml',t:'AI Interview Analyzer',c:'Natural Language Processing',d:'Transcribes interview audio, then scores keyword matches and sentiment, shown in a Streamlit dashboard. Improved assessment efficiency by about 30%.',m:[['Efficiency','~30%'],['Pipeline','Speech-to-Text']],k:['Python','NLP','Flask','Streamlit']},
-{g:'ml',t:'Traffic Monitoring System',c:'Computer Vision',d:'Real-time vehicle detection and counting with YOLOv5, plus a speed module based on frame-to-frame displacement and camera calibration.',m:[['Detector','YOLOv5'],['Mode','Real-time']],k:['Python','YOLOv5','OpenCV','PyTorch']},
-{g:'ml',t:'NIFTY Index Historical EDA',c:'Data Analysis',d:'Cleaned and normalized historical NIFTY data to find volatility spikes, seasonal trends and sector correlations for investment decisions.',m:[['Scope','Historical'],['Focus','Sector-wise']],k:['Python','Pandas','Seaborn','Excel']},
-{g:'ml',t:'IoT Air Pollution Monitoring',c:'IoT & Systems',d:'Raspberry Pi sensor node with DHT11, a live dashboard and SMS alerts when safety thresholds are breached. Boosted monitoring efficiency by 40%.',m:[['Efficiency','+40%'],['Sensor','DHT11']],k:['Python','Raspberry Pi','GPIO','SMS Alerts']},
-{g:'fs',t:'Flavorsify – Import & Export Website',c:'Full-Stack (MERN)',d:'Responsive multi-page site for a dehydrated-powder import/export company: reusable React components, dynamic product routes, a Node/Express REST catalog on MongoDB Atlas, Cloudinary images and a WhatsApp enquiry flow. Frontend on Vercel, backend on Render.',m:[['Frontend','Vercel'],['Backend','Render'],['Images','Cloudinary']],k:['React.js','Vite','Node.js','Express','MongoDB']},
-{g:'fs',t:'Embroidery E-Commerce Website',c:'Full-Stack (MERN) · Client project',d:'Live e-commerce site for a local embroidery business. Full CRUD product APIs, an admin panel so the client manages listings alone, and a click-to-WhatsApp ordering flow with pre-filled messages. Handles real customer traffic and orders.',m:[['Status','Live'],['Admin','Full CRUD'],['Ordering','WhatsApp']],k:['MongoDB','Express','React.js','Node.js']}];
-const SKILLS=[["Languages & BI","Python · SQL · Power BI · Excel"],["ML / DL","scikit-learn · TensorFlow · XGBoost · Random Forest · NLP · OpenCV · YOLOv5"],["Data & Visualization","Pandas · NumPy · Matplotlib · Seaborn · Flask · Streamlit"],["Frontend","React.js · React Router · Vite · JavaScript ES6+ · HTML5 · CSS3"],["Backend & Deployment","Node.js · Express.js · MongoDB · Mongoose · REST APIs · Cloudinary · Vercel · Render"],["Tools & Concepts","Git · GitHub · Postman · Jupyter · VS Code · EDA · ETL"]];
-const TL=[["Expected Aug 2027","B.Tech – Computer Science (Data Science)","Malla Reddy College of Engineering","CGPA 7.5 / 10. Focus on ML models, deep learning and data pipelines.",""],
-["2026","Full-Stack Developer – Client project","Embroidery E-Commerce Website (live)","Built and deployed a MERN store with an admin panel and WhatsApp ordering for a local business.","r"],
-["Jun 2026","Data Science Intern","Cognifyz IT Solutions","Cleaned datasets, ran EDA, built Matplotlib/Seaborn visuals and supported feature engineering for ML pipelines.",""],
-["Jan 2024 – Jul 2024","Industrial Trainee – Data & Systems Analysis","DRDL, DRDO – Hyderabad","Analysed defence sensor datasets, produced structured reports, and worked with ETL pipelines and compliance reporting.","r"],
-["Jul 2024","Diploma – Electronics & Communications","TKR College of Engineering","CGPA 7.7 / 10.",""],
-["2021","SSC","Sri Sai Grammar High School","CGPA 10 / 10.",""]];
-const CERTS=[["AI-First Software Engineering","Infosys Springboard"],["OpenAI Generative Pre-trained Models for Developers","Infosys Springboard"],["Prompt Engineering","Infosys Springboard"],["Internship Completion Certificate","Cognifyz IT Solutions"],["Industrial Training Certificate","DRDL, DRDO"]];
-
-$('#h1').innerHTML='Building intelligent systems. <span class="g">Shipping full-stack products.</span>';
-// word-by-word zoom for the headline
-(()=>{const h=$('#h1');let i=0;const wrap=(n)=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t)}else{const s=document.createElement('span');s.className='w';s.style.setProperty('--i',i++);s.textContent=t;f.append(s)}});c.replaceWith(f)}else if(c.classList&&c.classList.contains('g')){wrap(c);c.querySelectorAll('.w').forEach(w=>w.classList.add('g'));c.classList.remove('g')}})};wrap(h)})();
-
-DOMAINS.forEach(([i,t,d])=>$('#domains').append(el(`<div class="rv"><div class="card dm"><div class="ico">${i}</div><h3>${t}</h3><p>${d}</p></div></div>`)));
-const tg=s=>s.split(' · ').map(x=>`<span>${x}</span>`).join('');
-const r1=SKILLS.slice(0,3).map(s=>s[1]).join(' · '),r2=SKILLS.slice(3).map(s=>s[1]).join(' · ');
-$('#m1').innerHTML=tg(r1)+tg(r1);$('#m2').innerHTML=tg(r2)+tg(r2);
-SKILLS.forEach(([t,d])=>$('#slist').append(el(`<div class="rv"><div class="card"><h3>${t}</h3><div class="tags">${d.split(' · ').map(x=>`<span class="tag">${x}</span>`).join('')}</div></div></div>`)));
-$('#tl').append(...TL.map(([y,r,c,d,k])=>el(`<article class="rv ${k}"><div class="card"><time>${y}</time><h3>${r}</h3><em>${c}</em><ul><li>${d}</li></ul></div></article>`)));
-CERTS.forEach(([t,i])=>$('#clist').append(el(`<div class="rv"><div class="card dm"><div class="ico">✓</div><h3>${t}</h3><p>${i}</p></div></div>`)));
-
-const F=[['all','All projects'],['ml','ML & Data Science'],['fs','Full-Stack (MERN)']];
-function draw(f){
-  $('#plist').replaceChildren(...PROJECTS.filter(p=>f==='all'||p.g===f).map((p,i)=>{
-    const n=el(`<div class="pc rv in" style="--d:${i*.08}s"><div class="card ti"><small>${p.c}</small><h3>${p.t}</h3><div class="tags">${p.k.map(x=>`<span class="tag">${x}</span>`).join('')}</div>
-    <button class="tog" aria-expanded="false">Show details +</button><div class="more"><div><p>${p.d}</p><div class="met">${p.m.map(([a,b])=>`<span>${a}<b>${b}</b></span>`).join('')}</div></div></div></div></div>`);
-    const b=n.querySelector('.tog');b.onclick=()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Hide details −':'Show details +'};
-    const ti=n.querySelector('.ti');
-    if(!RM)n.addEventListener('pointermove',e=>{const r=n.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ti.style.transform=`rotateX(${-y*9}deg) rotateY(${x*9}deg) scale(1.025)`});
-    n.addEventListener('pointerleave',()=>ti.style.transform='');
-    return n}));
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/danam.webp" as="image" fetchpriority="high">
+<meta name="author" content="Danam Laxmikanth">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f8f7f3">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Danam Laxmikanth | Founder of L&amp;S Technologies">
+<meta property="og:description" content="Danam Laxmikanth is the founder of L&amp;S Technologies and a full-stack developer in Hyderabad. Explore his resort websites, WhatsApp automation and AI projects.">
+<meta property="og:url" content="https://newportfolio-nine-beta.vercel.app/">
+<meta property="og:image" content="https://newportfolio-nine-beta.vercel.app/assets/profile.jpg">
+<meta property="og:image:alt" content="Danam Laxmikanth, founder of L&amp;S Technologies">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://newportfolio-nine-beta.vercel.app/#profile",
+  "url": "https://newportfolio-nine-beta.vercel.app/",
+  "name": "Danam Laxmikanth | Founder of L&S Technologies",
+  "description": "Danam Laxmikanth is the founder of L&S Technologies and a full-stack developer in Hyderabad. Explore his resort websites, WhatsApp automation and AI projects.",
+  "inLanguage": "en-IN",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth",
+    "name": "Danam Laxmikanth",
+    "alternateName": "Laxmikanth Danam",
+    "givenName": "Laxmikanth",
+    "familyName": "Danam",
+    "url": "https://newportfolio-nine-beta.vercel.app/",
+    "image": "https://newportfolio-nine-beta.vercel.app/assets/profile.jpg",
+    "jobTitle": "Founder and Full-Stack Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "L&S Technologies",
+      "founder": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      },
+      "@id": "https://newportfolio-nine-beta.vercel.app/#ls-technologies",
+      "description": "L&S Technologies builds websites, WhatsApp automations and QR tools for businesses.",
+      "location": {
+        "@type": "City",
+        "name": "Hyderabad, India"
+      }
+    },
+    "homeLocation": {
+      "@type": "City",
+      "name": "Hyderabad, India"
+    },
+    "knowsAbout": [
+      "Full-stack web development",
+      "Machine learning",
+      "Computer vision",
+      "WhatsApp automation",
+      "QR code applications",
+      "Web design",
+      "Data science"
+    ],
+    "sameAs": [
+      "https://github.com/laxmikanth-gh",
+      "https://www.linkedin.com/in/laxmikanthdanam/"
+    ],
+    "description": "Danam Laxmikanth is a full-stack developer in Hyderabad, India, and the founder of L&S Technologies.",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Malla Reddy College of Engineering"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "TKR College of Engineering"
+    },
+    "mainEntityOfPage": {
+      "@id": "https://newportfolio-nine-beta.vercel.app/#profile"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://newportfolio-nine-beta.vercel.app/#website",
+    "url": "https://newportfolio-nine-beta.vercel.app/",
+    "name": "Danam Laxmikanth",
+    "publisher": {
+      "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+    },
+    "inLanguage": "en-IN"
+  },
+  "author": {
+    "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "@id": "https://newportfolio-nine-beta.vercel.app/#questions",
+      "name": "Quick answers",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-who",
+          "name": "Who is Danam Laxmikanth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Danam Laxmikanth is the founder of L&S Technologies and a full-stack developer based in Hyderabad, India. He also uses the name Laxmikanth Danam on LinkedIn."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-company",
+          "name": "What does L&S Technologies build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L&S Technologies builds websites, WhatsApp automations and QR tools for businesses. Examples include a wedding venue website for Vishwaksen Retreat & Convention, a private villa website for Aara Crescent and a QR review page for MSN Resorts & Convention."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-msn-work",
+          "name": "What did Danam build for MSN Resorts & Convention?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Danam built a guest website, a WhatsApp assistant that answers questions in English, Telugu and Hindi, and a QR page for reviews and directions. Guests can ask about rooms, day outings or event spaces."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-technical",
+          "name": "Which full-stack and AI projects can I explore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flavorsify and the embroidery store use React, Node.js, Express and MongoDB. Danam’s AI work includes an interview analysis tool, fall detection from motion sensors and vehicle tracking with computer vision."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-education-training",
+          "name": "Where does Danam study and where has he trained?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Danam is pursuing a B.Tech in Computer Science (Data Science) at Malla Reddy College of Engineering, with graduation expected in August 2027. He trained at DRDL, DRDO in Hyderabad and completed a data science internship at Cognifyz IT Solutions."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://newportfolio-nine-beta.vercel.app/#answer-get-in-touch",
+          "name": "How can I contact Danam or get his résumé?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the email or WhatsApp links to discuss a project or role. The résumé section has separate PDF downloads for MERN full-stack development and machine learning and data science."
+          }
+        }
+      ]
+    }
+  ],
+  "mentions": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/msn-resorts.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/msn-resorts.html",
+      "name": "MSN Resorts & Convention",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/vishwaksen-retreat-convention.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/vishwaksen-retreat-convention.html",
+      "name": "Vishwaksen Retreat & Convention",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/aara-crescent.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/aara-crescent.html",
+      "name": "Aara Crescent",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/msn-whatsapp-automation.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/msn-whatsapp-automation.html",
+      "name": "MSN WhatsApp Assistant",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/msn-qr-reviews.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/msn-qr-reviews.html",
+      "name": "MSN QR Review System",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/qr-room-service-prototype.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/qr-room-service-prototype.html",
+      "name": "In-Room QR Ordering · Prototype",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/flavorsify.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/flavorsify.html",
+      "name": "Flavorsify",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/embroidery-store.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/embroidery-store.html",
+      "name": "Embroidery Store",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/fall-detection-system.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/fall-detection-system.html",
+      "name": "Fall Detection System",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/ai-interview-analyzer.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/ai-interview-analyzer.html",
+      "name": "AI Interview Analyzer",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/traffic-monitoring.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/traffic-monitoring.html",
+      "name": "Traffic Monitoring System",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/nifty-historical-data.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/nifty-historical-data.html",
+      "name": "NIFTY Index Historical EDA",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://newportfolio-nine-beta.vercel.app/projects/iot-air-monitoring.html#project",
+      "url": "https://newportfolio-nine-beta.vercel.app/projects/iot-air-monitoring.html",
+      "name": "IoT Air Pollution Monitoring",
+      "creator": {
+        "@id": "https://newportfolio-nine-beta.vercel.app/#danam-laxmikanth"
+      }
+    }
+  ]
 }
-F.forEach(([id,l],i)=>{const b=el(`<button class="chip" role="tab" aria-selected="${i===0}">${l}</button>`);
-  b.onclick=()=>{$$('.chip').forEach(x=>x.setAttribute('aria-selected','false'));b.setAttribute('aria-selected','true');draw(id)};$('.filters').append(b)});
-draw('all');
-
-// spotlight follows pointer inside cards
-document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
-
-// scroll reveal with stagger + counters
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t)}}),{threshold:.15});
-$$('.rv:not(.in)').forEach((n,i)=>{n.style.setProperty('--d',(i%4)*.09+'s');io.observe(n)});
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const b=e.target,to=+b.dataset.to,s=b.dataset.s||'';co.unobserve(b);
-  if(RM){b.textContent=to+s;return}const t0=performance.now();(function f(t){const k=Math.min((t-t0)/1600,1);b.textContent=Math.round(to*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
-$$('[data-to]').forEach(b=>co.observe(b));
-
-// typing roles
-(()=>{const R=['ML Engineer','Data Scientist','Computer Vision Developer','MERN Full-Stack Developer'],o=$('#role');if(RM){o.textContent=R[0];return}
-let i=0,j=0,d=false;(function tick(){const w=R[i];o.textContent=w.slice(0,j);if(!d&&j<w.length){j++;setTimeout(tick,75)}else if(!d){d=true;setTimeout(tick,1500)}else if(j>0){j--;setTimeout(tick,35)}else{d=false;i=(i+1)%R.length;setTimeout(tick,300)}})()})();
-
-// nav: progress bar, active link, timeline fill
-const secs=$$('section[id]'),links=$$('.links a');
-addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';
-  const tl=$('#tl').getBoundingClientRect();$('#tl').style.setProperty('--p',Math.max(0,Math.min(1,(innerHeight*.6-tl.top)/tl.height)));
-  let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
-
-// theme
-const root=document.documentElement;
-try{const s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch(e){}
-$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
-  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
-
-// animated particle network background
-(()=>{const c=$('#net'),x=c.getContext('2d');let W,H,P=[],m={x:-999,y:-999},col='#5b9dff',f=0;
-const init=()=>{const r=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);
-  const n=Math.round(Math.min(90,W*H/16000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))};
-addEventListener('resize',init);addEventListener('pointermove',e=>{m.x=e.clientX;m.y=e.clientY});init();
-(function loop(){if(!(f++%60))col=getComputedStyle(root).getPropertyValue('--a').trim()||col;
-  x.clearRect(0,0,W,H);x.fillStyle=col;
-  P.forEach((p,i)=>{if(!RM){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
-    const dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);if(d<160){p.x+=dx*.012;p.y+=dy*.012}}
-    x.globalAlpha=.7;x.beginPath();x.arc(p.x,p.y,1.8,0,7);x.fill();
-    for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){x.globalAlpha=(1-d/130)*.35;x.strokeStyle=col;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
-  if(!RM)requestAnimationFrame(loop)})()})();
 </script>
-
-</body>
-</html>
+<script>try{if(localStorage.getItem("dl-theme")==="dark") document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="assets/portfolio.css">
+<script defer src="assets/portfolio.js"></script>
+<noscript><style>.theme,.filters,.work-bottom,.burger{display:none!important}.opener{display:inline}.corner{display:none}</style></noscript>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute"><defs><symbol id="i-work" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="i-talk" viewBox="0 0 24 24"><path d="M4.1 16A9 9 0 0 1 3 11.6C3 6.6 7 3 12.2 3S21.5 6.6 21.5 11.6 17.4 20 12.2 20c-1.4 0-2.8-.3-4-.8L3 21Z"/><path d="M8.5 11.5h.1m3.4 0h.1m3.4 0h.1" stroke-width="2.4"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8.5 12h7m-7 4h5"/></symbol><symbol id="i-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m7 7-7-7 7-7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M3.5 12h17M12 3.5v17"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 13 5 5 10-12"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M21.3 13.1A9.3 9.3 0 0 1 10.9 2.7a9.3 9.3 0 1 0 10.4 10.4Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="3"/><path d="m3 6 8 6a1.8 1.8 0 0 0 2 0l8-6"/></symbol><symbol id="i-in" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><path fill-rule="evenodd" d="M2 3.7A1.7 1.7 0 0 1 3.7 2h16.6A1.7 1.7 0 0 1 22 3.7v16.6a1.7 1.7 0 0 1-1.7 1.7H3.7A1.7 1.7 0 0 1 2 20.3ZM5 9.6h3V19H5ZM6.5 5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 1 0 0-3.5ZM10 9.6h2.9v1.3A3.3 3.3 0 0 1 15.8 9.3c3 0 3.5 1.9 3.5 4.5V19h-3v-4.7c0-1.1 0-2.5-1.5-2.5S13 13 13 14.2V19h-3Z"/></g></symbol><symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 1.1a11.1 11.1 0 0 0-3.5 21.6c.55.1.76-.24.76-.54v-2c-3.1.68-3.76-1.31-3.76-1.31-.5-1.29-1.23-1.64-1.23-1.64-1-.7.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.08-1.24-5.08-5.5 0-1.22.43-2.21 1.15-3-.11-.28-.5-1.41.11-2.94 0 0 .94-.3 3.06 1.14a10.7 10.7 0 0 1 5.58 0c2.12-1.44 3.06-1.14 3.06-1.14.61 1.53.22 2.66.11 2.94.72.79 1.15 1.78 1.15 3 0 4.27-2.61 5.21-5.09 5.49.4.34.76 1.02.76 2.07v2.99c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 1.1"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.1 8.5L2 22l1.6-5.4a9.6 9.6 0 1 1 18-4.8Z"/><path stroke="none" fill="currentColor" d="M8.2 6.5c-.7 0-1.7 1-1.7 2.4s1.2 3.4 3 5.1 4.1 2.8 5.3 2.8 2.5-.9 2.5-2c0-.4-.1-.6-.4-.8l-2.3-1.1c-.5-.2-.7-.1-.9.2l-.9 1c-.2.2-.4.2-.7.1-1.4-.6-2.7-1.9-3.2-2.9-.1-.3-.1-.4.1-.7l.8-1c.1-.2.1-.4 0-.7L8.9 7c-.2-.4-.3-.5-.7-.5Z"/></symbol><symbol id="i-screen" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect width="13" height="20" x="5.5" y="2" rx="2.4"/><path d="M11 18h2"/></symbol><symbol id="i-web" viewBox="0 0 24 24"><rect x="1.5" y="3" width="21" height="18" rx="3"/><path d="M2 8h20M5 5.5h.1m2.6 0h.1M9 12l-2 2 2 2m6-4 2 2-2 2m-2-5-2 6"/></symbol><symbol id="i-flow" viewBox="0 0 24 24"><rect x="2" y="2" width="7" height="7" rx="2"/><rect x="15" y="15" width="7" height="7" rx="2"/><path d="M13 5.5h3a3 3 0 0 1 3 3V11M5.5 13v3a3 3 0 0 0 3 3H11"/></symbol><symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="9.4" ry="3.6"/><path d="M2.6 5.5v13a9.4 3.6 0 0 0 18.8 0v-13M2.6 12a9.4 3.6 0 0 0 18.8 0"/></symbol><symbol id="i-qr" viewBox="0 0 24 24"><rect x="2" y="2" width="7" height="7" rx="1"/><rect x="15" y="2" width="7" height="7" rx="1"/><rect x="2" y="15" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3v5m8-8v3m-4 4h4"/></symbol><symbol id="i-cloche" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0Z M1 20h22M12 4v3m-2-3h4M7 13a6 6 0 0 1 3-2.7"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 15H3L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4.5 16A2 2 0 0 1 3 14V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol></defs></svg>
+<header class="top"><div class="container bar">
+ <a class="logo" href="#home" aria-label="Danam Laxmikanth, home"><svg viewBox="0 0 68 40" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 2h15a18 18 0 1 1 0 36H1zm9.7 8.6v18.8H16a9.4 9.4 0 0 0 0-18.8ZM36 2h9.7v27.3H56V38H36Z"/><circle cx="62.7" cy="33.4" r="4.95" fill="var(--accent)"/></svg></a>
+ <nav aria-label="Main" id="navigation"><a aria-current="location" href="#home">Home</a><a href="#projects">Work</a><a href="#skills">Expertise</a><a href="#about">About</a><a href="#questions">FAQ</a></nav>
+ <div class="actions"><button class="theme circle" type="button" aria-label="Switch to dark mode"><svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg></button><a href="#contact" class="btn primary talk">Let’s talk <svg class="icon i-talk" aria-hidden="true"><use href="#i-talk"/></svg></a><button class="burger circle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+</div></header>
+<main id="main">
+<section aria-label="Introduction" class="hero"><div class="container intro">
+ <div class="identity" id="danam-laxmikanth">
+ <div class="availability"><span></span>Available for work</div>
+ <h1><span>Danam<svg class="rays" viewBox="0 0 80 82" aria-hidden="true"><path d="M14 37Q8 22 10 5Q11 1 15 2T19 8L18 36Q16 40 14 37ZM31 46 52 13Q56 8 60 11T59 19L35 48Q30 52 31 46ZM42 61Q59 52 75 51Q80 52 79 57T74 61L44 66Q39 66 42 61Z"/></svg></span> <span><span class="kern">La</span>xmikanth<span class="dot">.</span></span></h1>
+ <p class="intro-copy">Full-stack developer and <strong>Founder of L&amp;S Technologies.</strong> <span class="what">I build websites, WhatsApp automations and AI tools.</span></p>
+ <div class="row"><a href="#projects" class="btn primary">View my work <svg class="icon i-work" aria-hidden="true"><use href="#i-work"/></svg></a><details class="resumes"><summary class="btn outline"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Résumé <svg class="icon i-chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="dropdown"><span class="menu-heading">Download résumé</span><a href="resumes/Danam_Laxmikanth_MERN_Resume.pdf" download="Danam_Laxmikanth_MERN_Resume.pdf" aria-label="Download MERN full-stack résumé (PDF)"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg> <span>MERN full-stack</span> <small>PDF</small></a><a href="resumes/Danam_Laxmikanth_ML_Resume.pdf" download="Danam_Laxmikanth_ML_Resume.pdf" aria-label="Download ML and data science résumé (PDF)"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg> <span>ML &amp; data science</span> <small>PDF</small></a></div></details></div>
+ <div class="links"><a class="" href="https://www.linkedin.com/in/laxmikanthdanam/" aria-label="LinkedIn profile" target="_blank" rel="me noopener noreferrer"><svg class="icon i-in" aria-hidden="true"><use href="#i-in"/></svg></a><a class="" href="https://github.com/laxmikanth-gh" aria-label="GitHub profile" target="_blank" rel="me noopener noreferrer"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg></a><a class="" href="mailto:laxmikanthbunny19@gmail.com" aria-label="Email Danam"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"/></svg></a><span class="location"><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"/></svg> Hyderabad, India</span></div>
+ </div>
+ <div class="portrait"><div class="sun"></div><img src="assets/danam.webp" alt="Danam Laxmikanth" width="1122" height="1402" fetchpriority="high"><div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text dy="0"><textPath href="#ring" textLength="275.6">FULL-STACK DEVELOPER • FOUNDER • </textPath></text></svg><svg viewBox="0 0 120 120" class="burst"><path d="M60 32v56" transform="rotate(0 60 60)"/><path d="M60 32v56" transform="rotate(30 60 60)"/><path d="M60 32v56" transform="rotate(60 60 60)"/><path d="M60 32v56" transform="rotate(90 60 60)"/><path d="M60 32v56" transform="rotate(120 60 60)"/><path d="M60 32v56" transform="rotate(150 60 60)"/></svg></div></div>
+</div></section>
+<section id="projects" class="container work section">
+ <div class="head" id="all-work"><h2>Selected work<span class="dot">.</span></h2><div class="filters" role="group" aria-label="Filter projects">
+ <button data-filter="featured" aria-pressed="true">Featured</button><button data-filter="web" aria-pressed="false">Websites</button><button data-filter="automation" aria-pressed="false">Automation</button><button data-filter="ai" aria-pressed="false">AI &amp; data</button><button data-filter="all" aria-pressed="false">All <sup>13</sup></button>
+ </div></div>
+ <div class="cards"><article class="project" id="msn" data-category="web" data-featured="true">
+ <div class="art msn" aria-hidden="true"><img src="assets/msn.jpg" alt="" width="760" height="520" loading="lazy"><span class="wordmark"><b>MSN</b><small>Resorts &amp; Convention</small></span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/msn-resorts.html" aria-haspopup="dialog" aria-controls="panel-msn">MSN Resorts &amp; Convention</a></h3><p>Resort guest website</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-msn" aria-labelledby="h-msn">
+ <div class="modal"><div class="modal-nav"><span class="label">Resort guest website</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Nandigama, Telangana</span><h2 id="h-msn">MSN Resorts &amp; Convention<span class="dot">.</span></h2>
+ <p>I brought resort information and guest enquiries together in a single web experience. A guest can explore a stay, ask about a room and start an enquiry without leaving the page.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Room photos and details</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Wedding venues and day outings</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Guided enquiries and staff contact</li></ul>
+ <div class="tags"><span>JavaScript</span><span>Responsive design</span><span>Guest assistant</span></div><a class="read-project" href="projects/msn-resorts.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><figure class="still"><img src="assets/msn-assistant.png" width="1280" height="800" alt="MSN guest website with a pool photograph and an open room enquiry" loading="lazy"><figcaption>Guest website preview with sample room pricing</figcaption></figure></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="vishwaksen" data-category="web" data-featured="true">
+ <div class="art vishwaksen" aria-hidden="true"><img src="assets/vishwaksen.webp" alt="" width="760" height="520" loading="lazy"><span class="wordmark"><b>Vishwaksen</b><small>Retreat &amp; Convention</small></span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/vishwaksen-retreat-convention.html" aria-haspopup="dialog" aria-controls="panel-vishwaksen">Vishwaksen Retreat &amp; Convention</a></h3><p>Wedding venue website</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-vishwaksen" aria-labelledby="h-vishwaksen">
+ <div class="modal"><div class="modal-nav"><span class="label">Wedding venue website</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Koheda, Hyderabad</span><h2 id="h-vishwaksen">Vishwaksen Retreat &amp; Convention<span class="dot">.</span></h2>
+ <p>I built two routes for visitors to the retreat. Couples can start planning a wedding, while families can choose a date to visit the property. Both routes prepare an enquiry for WhatsApp.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Filterable property gallery</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Date and guest count fields</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Mobile directions and WhatsApp enquiries</li></ul>
+ <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WhatsApp</span></div><a class="read-project" href="projects/vishwaksen-retreat-convention.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><figure class="still switcher"><div class="views" role="group" aria-label="Preview size"><button type="button" data-device="desktop" aria-pressed="true"><svg class="icon i-screen" aria-hidden="true"><use href="#i-screen"/></svg> Desktop</button><button type="button" data-device="mobile" aria-pressed="false"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"/></svg> Mobile</button></div><img data-size="desktop" src="assets/vishwaksen-desktop.jpg" alt="Vishwaksen website on desktop" width="1440" height="930" loading="lazy"><img data-size="mobile" src="assets/vishwaksen-mobile.jpg" alt="Vishwaksen website on a phone" width="710" height="1485" loading="lazy" hidden></figure></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="aara" data-category="web" data-featured="true">
+ <div class="art aara" aria-hidden="true"><img src="assets/aara.webp" alt="" width="760" height="520" loading="lazy"><span class="wordmark"><b>Aara <i>Crescent</i></b><small>Resorts &amp; Staycation</small></span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/aara-crescent.html" aria-haspopup="dialog" aria-controls="panel-aara">Aara Crescent</a></h3><p>Private villa website</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-aara" aria-labelledby="h-aara">
+ <div class="modal"><div class="modal-nav"><span class="label">Private villa website</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Koheda, Hyderabad</span><h2 id="h-aara">Aara Crescent<span class="dot">.</span></h2>
+ <p>I designed the site around how guests choose a stay. They can explore the private pool, four bedrooms and lawn, then send the dates and details of their stay or celebration to the host.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Photo gallery and villa amenities</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Stay and event enquiry options</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Date selection and WhatsApp handoff</li></ul>
+ <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WhatsApp</span></div><a class="read-project" href="projects/aara-crescent.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><figure class="still switcher"><div class="views" role="group" aria-label="Preview size"><button type="button" data-device="desktop" aria-pressed="true"><svg class="icon i-screen" aria-hidden="true"><use href="#i-screen"/></svg> Desktop</button><button type="button" data-device="mobile" aria-pressed="false"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"/></svg> Mobile</button></div><img data-size="desktop" src="assets/aara-desktop.jpg" alt="Aara Crescent website on desktop" width="1440" height="930" loading="lazy"><img data-size="mobile" src="assets/aara-mobile.jpg" alt="Aara Crescent website on a phone" width="710" height="1485" loading="lazy" hidden></figure></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="assistant" data-category="automation" data-featured="true">
+ <div class="art assistant" aria-hidden="true"><div class="mock-chat"><div class="chat-icon"><svg class="icon i-whatsapp" aria-hidden="true"><use href="#i-whatsapp"/></svg></div><p>Hi, I’d like to plan a stay.</p><p>Welcome to MSN Resorts!<br>Choose your language.</p><span>English &nbsp; · &nbsp; <span lang="te">తెలుగు</span> &nbsp; · &nbsp; <span lang="hi">हिन्दी</span></span></div> <span class="test-tag">Try demo</span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/msn-whatsapp-automation.html" aria-haspopup="dialog" aria-controls="panel-assistant">MSN WhatsApp Assistant</a></h3><p>Multilingual automation</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-assistant" aria-labelledby="h-assistant">
+ <div class="modal"><div class="modal-nav"><span class="label">Multilingual automation</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">MSN Resorts &amp; Convention</span><h2 id="h-assistant">MSN WhatsApp Assistant<span class="dot">.</span></h2>
+ <p>I built a WhatsApp assistant that answers recurring questions in English, Telugu and Hindi. Guests can browse room types, explore venues or ask about day outings before talking to the resort team.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Language selection and guided replies</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Room, wedding and visit enquiries</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Resort guide, directions and staff handoff</li></ul>
+ <div class="tags"><span>Cloudflare Workers</span><span>JavaScript</span><span>QServe</span><span>WhatsApp</span></div><a class="read-project" href="projects/msn-whatsapp-automation.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><section class="demo chat" aria-label="Interactive WhatsApp preview"><div class="chat-bar"><svg class="icon i-whatsapp" aria-hidden="true"><use href="#i-whatsapp"/></svg> MSN Resorts</div><div class="languages" role="group" aria-label="Choose a language"><button data-lang="en" aria-pressed="true">English</button><button data-lang="te" lang="te" aria-pressed="false">తెలుగు</button><button data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button></div><div class="messages" aria-live="polite"></div><div class="choices"></div><small>Interactive preview · Messages stay on this page</small></section></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="reviews" data-category="automation" data-featured="true">
+ <div class="art reviews" aria-hidden="true"><div class="device"><img src="assets/qr-mobile.jpg" loading="lazy" alt="" width="710" height="1485"></div><span class="qr-cube"><svg class="icon i-qr" aria-hidden="true"><use href="#i-qr"/></svg></span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/msn-qr-reviews.html" aria-haspopup="dialog" aria-controls="panel-reviews">MSN QR Review System</a></h3><p>Guest feedback and directions</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-reviews" aria-labelledby="h-reviews">
+ <div class="modal"><div class="modal-nav"><span class="label">Guest feedback and directions</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">MSN Resorts &amp; Convention</span><h2 id="h-reviews">MSN QR Review System<span class="dot">.</span></h2>
+ <p>I built a mobile page guests can open from a printed QR code. It gives them a direct route to Google reviews, directions and the resort’s contact details, without needing to install an app.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>QR entry and a mobile landing page</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Google review and Maps links</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Call, WhatsApp and Instagram shortcuts</li></ul>
+ <div class="tags"><span>QR codes</span><span>Google Maps</span><span>Mobile web</span></div><a class="read-project" href="projects/msn-qr-reviews.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><figure class="still review-shot"><img src="assets/qr-mobile.jpg" width="710" height="1485" alt="MSN mobile landing page with Google review, directions and contact options" loading="lazy"></figure></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="dining" data-category="automation" data-featured="true">
+ <div class="art dining" aria-hidden="true"><div class="mock-food"><div class="food-icon"><svg class="icon i-cloche" aria-hidden="true"><use href="#i-cloche"/></svg></div><span>ROOM 12</span><strong>In-room dining</strong><div><span>Masala dosa</span><b>− &nbsp; 2 &nbsp; +</b></div><div><span>Filter coffee</span><b>− &nbsp; 1 &nbsp; +</b></div><footer>View order <b>₹300 <svg class="icon i-right" aria-hidden="true"><use href="#i-right"/></svg></b></footer></div> <span class="test-tag">Try demo</span></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/qr-room-service-prototype.html" aria-haspopup="dialog" aria-controls="panel-dining">In-Room QR Ordering</a></h3><p>Interactive prototype</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-dining" aria-labelledby="h-dining">
+ <div class="modal"><div class="modal-nav"><span class="label">Interactive prototype</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">30-room resort concept</span><h2 id="h-dining">In-Room QR Ordering<span class="dot">.</span></h2>
+ <p>I designed a room service prototype for a resort with 30 rooms. One shared QR code opens a menu. Guests select their room, adjust quantities and review their total before a simulated advance payment.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Room selection from 01 to 30</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Editable cart with a running total</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Simulated checkout using a sample menu</li></ul>
+ <div class="tags"><span>JavaScript</span><span>Mobile web</span><span>Prototype</span></div><a class="read-project" href="projects/qr-room-service-prototype.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><section class="demo dining" aria-label="Room service prototype"><div class="cart-title"><svg class="icon i-cloche" aria-hidden="true"><use href="#i-cloche"/></svg> In-room dining</div><div class="cart-form"><label for="room">Room number</label><select id="room" name="room" autocomplete="off"><option value="">Select a room</option><option value="01">Room 01</option><option value="02">Room 02</option><option value="03">Room 03</option><option value="04">Room 04</option><option value="05">Room 05</option><option value="06">Room 06</option><option value="07">Room 07</option><option value="08">Room 08</option><option value="09">Room 09</option><option value="10">Room 10</option><option value="11">Room 11</option><option value="12">Room 12</option><option value="13">Room 13</option><option value="14">Room 14</option><option value="15">Room 15</option><option value="16">Room 16</option><option value="17">Room 17</option><option value="18">Room 18</option><option value="19">Room 19</option><option value="20">Room 20</option><option value="21">Room 21</option><option value="22">Room 22</option><option value="23">Room 23</option><option value="24">Room 24</option><option value="25">Room 25</option><option value="26">Room 26</option><option value="27">Room 27</option><option value="28">Room 28</option><option value="29">Room 29</option><option value="30">Room 30</option></select><div class="menu-items"></div></div><div class="summary" hidden></div><div class="cart-total" aria-live="polite"></div><button class="checkout" type="button">Review order</button><button class="edit" hidden>Edit order</button><small>Sample menu · No orders or payments are sent</small></section></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="flavorsify" data-category="web" data-featured="false">
+ <div class="art flavorsify" aria-hidden="true"><svg class="leaf" viewBox="0 0 130 110"><g fill="currentColor"><path d="M64 107C1 105 29 61 2 40q60-3 62 67Zm2 0Q68 37 128 40c-24 19 1 65-62 67ZM65 73Q32 45 65 2q33 43 0 71Z"/></g></svg><strong>Flavorsify</strong></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/flavorsify.html" aria-haspopup="dialog" aria-controls="panel-flavorsify">Flavorsify</a></h3><p>Import and export catalogue</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-flavorsify" aria-labelledby="h-flavorsify">
+ <div class="modal"><div class="modal-nav"><span class="label">Import and export catalogue</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Full-stack development</span><h2 id="h-flavorsify">Flavorsify<span class="dot">.</span></h2>
+ <p>I built a product catalogue for a food exporter. Buyers can browse dehydrated powders and other products, read the details and send a product-specific enquiry on WhatsApp.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Product pages with dynamic routes</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>REST catalogue and Cloudinary images</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Vercel frontend and Render backend</li></ul>
+ <div class="tags"><span>React</span><span>Vite</span><span>Node.js</span><span>Express</span><span>MongoDB Atlas</span></div><a class="read-project" href="projects/flavorsify.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art flavorsify" aria-hidden="true"><svg class="leaf" viewBox="0 0 130 110"><g fill="currentColor"><path d="M64 107C1 105 29 61 2 40q60-3 62 67Zm2 0Q68 37 128 40c-24 19 1 65-62 67ZM65 73Q32 45 65 2q33 43 0 71Z"/></g></svg><strong>Flavorsify</strong></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="embroidery" data-category="web" data-featured="false">
+ <div class="art embroidery" aria-hidden="true"><svg class="thread" viewBox="-96 -96 192 192" fill="none" stroke="currentColor"><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(0)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(10)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(20)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(30)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(40)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(50)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(60)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(70)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(80)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(90)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(100)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(110)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(120)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(130)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(140)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(150)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(160)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(170)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(180)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(190)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(200)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(210)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(220)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(230)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(240)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(250)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(260)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(270)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(280)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(290)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(300)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(310)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(320)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(330)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(340)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(350)"/></svg></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/embroidery-store.html" aria-haspopup="dialog" aria-controls="panel-embroidery">Embroidery Store</a></h3><p>E-commerce website</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-embroidery" aria-labelledby="h-embroidery">
+ <div class="modal"><div class="modal-nav"><span class="label">E-commerce website</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Full-stack development</span><h2 id="h-embroidery">Embroidery Store<span class="dot">.</span></h2>
+ <p>I built a storefront for a local embroidery business. The owner manages listings in an admin panel, while shoppers can start an order with the product details already filled into WhatsApp.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Product catalogue and details</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Admin controls for adding, editing and removing listings</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Prefilled WhatsApp orders</li></ul>
+ <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div><a class="read-project" href="projects/embroidery-store.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art embroidery" aria-hidden="true"><svg class="thread" viewBox="-96 -96 192 192" fill="none" stroke="currentColor"><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(0)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(10)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(20)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(30)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(40)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(50)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(60)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(70)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(80)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(90)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(100)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(110)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(120)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(130)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(140)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(150)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(160)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(170)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(180)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(190)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(200)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(210)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(220)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(230)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(240)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(250)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(260)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(270)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(280)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(290)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(300)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(310)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(320)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(330)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(340)"/><ellipse cx="0" cy="-33" rx="31" ry="58" transform="rotate(350)"/></svg></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="fall" data-category="ai" data-featured="false">
+ <div class="art fall" aria-hidden="true"><svg class="trace" viewBox="0 0 320 156"><path d="M-1 85h32l7-6 6 8 11-3 13 8 11-10 4 4 12-22 8 15 5-10 6 35 5-13 7 10 7-30 7 19 10-73 13 122 7-80 6 43 6-29 5 18 7-7 6 11 5-19 6 21 4-17 4 5h18l3-3 7 6 8-5 4 4h14l4-3 7 2h42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/fall-detection-system.html" aria-haspopup="dialog" aria-controls="panel-fall">Fall Detection System</a></h3><p>Machine learning</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-fall" aria-labelledby="h-fall">
+ <div class="modal"><div class="modal-nav"><span class="label">Machine learning</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Wearable sensors</span><h2 id="h-fall">Fall Detection System<span class="dot">.</span></h2>
+ <p>I used accelerometer and gyroscope readings from the MobiFall dataset to distinguish falls from everyday movement. I combined decision trees, Random Forest and XGBoost in an ensemble model.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Accelerometer and gyroscope analysis</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>98% accuracy on the project dataset</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Email, Telegram and WhatsApp alerts</li></ul>
+ <div class="tags"><span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>Random Forest</span></div><a class="read-project" href="projects/fall-detection-system.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art fall" aria-hidden="true"><svg class="trace" viewBox="0 0 320 156"><path d="M-1 85h32l7-6 6 8 11-3 13 8 11-10 4 4 12-22 8 15 5-10 6 35 5-13 7 10 7-30 7 19 10-73 13 122 7-80 6 43 6-29 5 18 7-7 6 11 5-19 6 21 4-17 4 5h18l3-3 7 6 8-5 4 4h14l4-3 7 2h42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="interview" data-category="ai" data-featured="false">
+ <div class="art interview" aria-hidden="true"><div class="wave"><i style="height:7%"></i><i style="height:11%"></i><i style="height:16%"></i><i style="height:42%"></i><i style="height:25%"></i><i style="height:10%"></i><i style="height:34%"></i><i style="height:53%"></i><i style="height:92%"></i><i style="height:100%"></i><i style="height:58%"></i><i style="height:31%"></i><i style="height:14%"></i><i style="height:18%"></i><i style="height:38%"></i><i style="height:28%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:50%"></i><i style="height:27%"></i><i style="height:11%"></i><i style="height:32%"></i><i style="height:72%"></i><i style="height:93%"></i><i style="height:74%"></i><i style="height:35%"></i><i style="height:22%"></i><i style="height:11%"></i><i style="height:26%"></i><i style="height:47%"></i><i style="height:27%"></i><i style="height:13%"></i><i style="height:6%"></i></div></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/ai-interview-analyzer.html" aria-haspopup="dialog" aria-controls="panel-interview">AI Interview Analyzer</a></h3><p>Natural language processing</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-interview" aria-labelledby="h-interview">
+ <div class="modal"><div class="modal-nav"><span class="label">Natural language processing</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Speech and language</span><h2 id="h-interview">AI Interview Analyzer<span class="dot">.</span></h2>
+ <p>I built a dashboard that turns an interview recording into a transcript and highlights keyword matches and sentiment. Reviewers can read the text alongside the analysis.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Speech-to-text transcription</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Keyword and sentiment analysis</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Interactive review dashboard</li></ul>
+ <div class="tags"><span>Python</span><span>NLP</span><span>Flask</span><span>Streamlit</span></div><a class="read-project" href="projects/ai-interview-analyzer.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art interview" aria-hidden="true"><div class="wave"><i style="height:7%"></i><i style="height:11%"></i><i style="height:16%"></i><i style="height:42%"></i><i style="height:25%"></i><i style="height:10%"></i><i style="height:34%"></i><i style="height:53%"></i><i style="height:92%"></i><i style="height:100%"></i><i style="height:58%"></i><i style="height:31%"></i><i style="height:14%"></i><i style="height:18%"></i><i style="height:38%"></i><i style="height:28%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:50%"></i><i style="height:27%"></i><i style="height:11%"></i><i style="height:32%"></i><i style="height:72%"></i><i style="height:93%"></i><i style="height:74%"></i><i style="height:35%"></i><i style="height:22%"></i><i style="height:11%"></i><i style="height:26%"></i><i style="height:47%"></i><i style="height:27%"></i><i style="height:13%"></i><i style="height:6%"></i></div></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="traffic" data-category="ai" data-featured="false">
+ <div class="art traffic" aria-hidden="true"><svg class="roads" viewBox="0 0 330 210"><path d="M85 0v210m160 0V0" stroke-width="2" stroke="#eee"/><path d="M165 0v210" stroke-dasharray="23 14" stroke="#bbb" stroke-width="3"/><g fill="#d2d3ce"><rect x="105" y="15" width="34" height="69" rx="9"/><rect x="189" y="124" width="34" height="69" rx="9"/></g><path stroke-width="15" stroke="#47494b" d="M109 33h26m-26 35h26m58 71h26m-26 37h26"/><g stroke="#bbff44" fill="none" stroke-width="1.5"><path d="M96 9h52v82H96zM180 117h52v82h-52z"/></g></svg></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/traffic-monitoring.html" aria-haspopup="dialog" aria-controls="panel-traffic">Traffic Monitoring System</a></h3><p>Computer vision</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-traffic" aria-labelledby="h-traffic">
+ <div class="modal"><div class="modal-nav"><span class="label">Computer vision</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Video analysis</span><h2 id="h-traffic">Traffic Monitoring System<span class="dot">.</span></h2>
+ <p>I used YOLOv5 and OpenCV to detect and count vehicles in video. A second module uses camera calibration and movement between frames to estimate speed.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Vehicle detection and counting</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Frame-by-frame tracking</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Calibrated speed estimation</li></ul>
+ <div class="tags"><span>Python</span><span>YOLOv5</span><span>OpenCV</span><span>PyTorch</span></div><a class="read-project" href="projects/traffic-monitoring.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art traffic" aria-hidden="true"><svg class="roads" viewBox="0 0 330 210"><path d="M85 0v210m160 0V0" stroke-width="2" stroke="#eee"/><path d="M165 0v210" stroke-dasharray="23 14" stroke="#bbb" stroke-width="3"/><g fill="#d2d3ce"><rect x="105" y="15" width="34" height="69" rx="9"/><rect x="189" y="124" width="34" height="69" rx="9"/></g><path stroke-width="15" stroke="#47494b" d="M109 33h26m-26 35h26m58 71h26m-26 37h26"/><g stroke="#bbff44" fill="none" stroke-width="1.5"><path d="M96 9h52v82H96zM180 117h52v82h-52z"/></g></svg></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="nifty" data-category="ai" data-featured="false">
+ <div class="art nifty" aria-hidden="true"><div class="bars"><i style="height:15%"></i><i style="height:23%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:39%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:80%"></i><i style="height:77%"></i><i style="height:50%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:30%"></i><i style="height:38%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:90%"></i><i style="height:100%"></i></div></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/nifty-historical-data.html" aria-haspopup="dialog" aria-controls="panel-nifty">NIFTY Index Historical EDA</a></h3><p>Data analysis</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-nifty" aria-labelledby="h-nifty">
+ <div class="modal"><div class="modal-nav"><span class="label">Data analysis</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Exploratory data analysis</span><h2 id="h-nifty">NIFTY Index Historical EDA<span class="dot">.</span></h2>
+ <p>I cleaned historical NIFTY index data and visualised how volatility varied over time. I compared sectors to identify periods when their movements were closely correlated.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Data cleaning and normalisation</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Volatility and seasonality charts</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Sector correlation analysis</li></ul>
+ <div class="tags"><span>Python</span><span>Pandas</span><span>Seaborn</span><span>Excel</span></div><a class="read-project" href="projects/nifty-historical-data.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art nifty" aria-hidden="true"><div class="bars"><i style="height:15%"></i><i style="height:23%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:39%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:80%"></i><i style="height:77%"></i><i style="height:50%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:30%"></i><i style="height:38%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:90%"></i><i style="height:100%"></i></div></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article><article class="project" id="iot" data-category="ai" data-featured="false">
+ <div class="art iot" aria-hidden="true"><svg class="air" viewBox="-160 -75 320 150" fill="none" stroke="currentColor"><path d="M-180 -42C-72 -126 -78 -137 10 -42S91 -119.8 180 -54"/><path d="M-180 -38C-72 -114 -78 -133 10 -38S91 -114.19999999999999 180 -50"/><path d="M-180 -34C-72 -102 -78 -129 10 -34S91 -108.6 180 -46"/><path d="M-180 -30C-72 -90 -78 -125 10 -30S91 -103.0 180 -42"/><path d="M-180 -26C-72 -78 -78 -121 10 -26S91 -97.4 180 -38"/><path d="M-180 -22C-72 -66 -78 -117 10 -22S91 -91.8 180 -34"/><path d="M-180 -18C-72 -54 -78 -113 10 -18S91 -86.2 180 -30"/><path d="M-180 -14C-72 -42 -78 -109 10 -14S91 -80.6 180 -26"/><path d="M-180 -10C-72 -30 -78 -105 10 -10S91 -75.0 180 -22"/><path d="M-180 -6C-72 -18 -78 -101 10 -6S91 -69.4 180 -18"/><path d="M-180 -2C-72 -6 -78 -97 10 -2S91 -63.8 180 -14"/><path d="M-180 2C-72 6 -78 -93 10 2S91 -58.2 180 -10"/><path d="M-180 6C-72 18 -78 -89 10 6S91 -52.6 180 -6"/><path d="M-180 10C-72 30 -78 -85 10 10S91 -47.0 180 -2"/><path d="M-180 14C-72 42 -78 -81 10 14S91 -41.400000000000006 180 2"/><path d="M-180 18C-72 54 -78 -77 10 18S91 -35.8 180 6"/><path d="M-180 22C-72 66 -78 -73 10 22S91 -30.200000000000003 180 10"/><path d="M-180 26C-72 78 -78 -69 10 26S91 -24.6 180 14"/><path d="M-180 30C-72 90 -78 -65 10 30S91 -19.0 180 18"/><path d="M-180 34C-72 102 -78 -61 10 34S91 -13.400000000000006 180 22"/><path d="M-180 38C-72 114 -78 -57 10 38S91 -7.800000000000004 180 26"/><path d="M-180 42C-72 126 -78 -53 10 42S91 -2.200000000000003 180 30"/></svg></div>
+ <div class="card-meta"><div><h3><a class="opener" href="projects/iot-air-monitoring.html" aria-haspopup="dialog" aria-controls="panel-iot">IoT Air Pollution Monitoring</a></h3><p>Internet of Things</p></div><span class="corner"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></span></div>
+ <dialog id="panel-iot" aria-labelledby="h-iot">
+ <div class="modal"><div class="modal-nav"><span class="label">Internet of Things</span><button type="button" class="dismiss circle" aria-label="Close project" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="modal-body"><div class="case-copy"><span class="caption">Sensor data</span><h2 id="h-iot">IoT Air Pollution Monitoring<span class="dot">.</span></h2>
+ <p>I built a Raspberry Pi monitoring dashboard that displays sensor readings alongside temperature and humidity. The system issues an SMS alert when a reading crosses its configured threshold.</p><ul class="features"><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Raspberry Pi sensor interface</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Live readings and environmental context</li><li><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>Threshold-based SMS alerts</li></ul>
+ <div class="tags"><span>Python</span><span>Raspberry Pi</span><span>GPIO</span><span>DHT11</span></div><a class="read-project" href="projects/iot-air-monitoring.html"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg> Full project details</a></div><div class="case-demo"><div class="art iot" aria-hidden="true"><svg class="air" viewBox="-160 -75 320 150" fill="none" stroke="currentColor"><path d="M-180 -42C-72 -126 -78 -137 10 -42S91 -119.8 180 -54"/><path d="M-180 -38C-72 -114 -78 -133 10 -38S91 -114.19999999999999 180 -50"/><path d="M-180 -34C-72 -102 -78 -129 10 -34S91 -108.6 180 -46"/><path d="M-180 -30C-72 -90 -78 -125 10 -30S91 -103.0 180 -42"/><path d="M-180 -26C-72 -78 -78 -121 10 -26S91 -97.4 180 -38"/><path d="M-180 -22C-72 -66 -78 -117 10 -22S91 -91.8 180 -34"/><path d="M-180 -18C-72 -54 -78 -113 10 -18S91 -86.2 180 -30"/><path d="M-180 -14C-72 -42 -78 -109 10 -14S91 -80.6 180 -26"/><path d="M-180 -10C-72 -30 -78 -105 10 -10S91 -75.0 180 -22"/><path d="M-180 -6C-72 -18 -78 -101 10 -6S91 -69.4 180 -18"/><path d="M-180 -2C-72 -6 -78 -97 10 -2S91 -63.8 180 -14"/><path d="M-180 2C-72 6 -78 -93 10 2S91 -58.2 180 -10"/><path d="M-180 6C-72 18 -78 -89 10 6S91 -52.6 180 -6"/><path d="M-180 10C-72 30 -78 -85 10 10S91 -47.0 180 -2"/><path d="M-180 14C-72 42 -78 -81 10 14S91 -41.400000000000006 180 2"/><path d="M-180 18C-72 54 -78 -77 10 18S91 -35.8 180 6"/><path d="M-180 22C-72 66 -78 -73 10 22S91 -30.200000000000003 180 10"/><path d="M-180 26C-72 78 -78 -69 10 26S91 -24.6 180 14"/><path d="M-180 30C-72 90 -78 -65 10 30S91 -19.0 180 18"/><path d="M-180 34C-72 102 -78 -61 10 34S91 -13.400000000000006 180 22"/><path d="M-180 38C-72 114 -78 -57 10 38S91 -7.800000000000004 180 26"/><path d="M-180 42C-72 126 -78 -53 10 42S91 -2.200000000000003 180 30"/></svg></div></div></div>
+ <div class="modal-nav project-controls"><button type="button" class="prev">Previous</button><span class="position label"></span><button type="button" class="next">Next project</button></div>
+ </div></dialog></article></div>
+ <div class="work-bottom"><button type="button" id="see-all" class="btn outline">View all 13 projects <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><span class="sr" role="status" id="item-count"></span></div>
+</section>
+<section id="skills" class="expertise-wrap section"><div class="container">
+ <h2>Expertise<span class="dot">.</span></h2>
+ <div class="services">
+ <article class="expertise"><div><svg class="icon i-web" aria-hidden="true"><use href="#i-web"/></svg></div><h3>Full-stack websites</h3><p>I build mobile-friendly websites, product catalogues and admin panels that business owners can update themselves.</p><div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Vercel</span></div><a class="text-link" data-view="web" href="#projects">View projects <svg class="icon i-work" aria-hidden="true"><use href="#i-work"/></svg></a></article>
+ <article class="expertise"><div><svg class="icon i-flow" aria-hidden="true"><use href="#i-flow"/></svg></div><h3>Business automation</h3><p>I turn recurring customer questions into guided WhatsApp conversations and connect QR codes to menus, directions and reviews.</p><div class="tags"><span>WhatsApp</span><span>Cloudflare Workers</span><span>JavaScript</span></div><a class="text-link" data-view="automation" href="#projects">View projects <svg class="icon i-work" aria-hidden="true"><use href="#i-work"/></svg></a></article>
+ <article class="expertise"><div><svg class="icon i-data" aria-hidden="true"><use href="#i-data"/></svg></div><h3>AI &amp; data science</h3><p>I use video, text and sensor data to build tools for vehicle tracking, interview analysis and fall detection.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>scikit-learn</span><span>SQL</span></div><a class="text-link" data-view="ai" href="#projects">View projects <svg class="icon i-work" aria-hidden="true"><use href="#i-work"/></svg></a></article>
+ </div>
+ <details class="toolkit"><summary>Full toolkit<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div><strong>Web</strong><p>HTML5, CSS3, JavaScript, React, React Router, Vite</p></div><div><strong>Backend</strong><p>Node.js, Express, REST APIs, MongoDB, Mongoose, Flask</p></div><div><strong>Deployment</strong><p>Cloudflare Workers, Cloudinary, Vercel, Render</p></div><div><strong>Machine learning</strong><p>Python, scikit-learn, TensorFlow, XGBoost, Random Forest, NLP, OpenCV, YOLOv5, PyTorch</p></div><div><strong>Data &amp; visualisation</strong><p>SQL, Power BI, Excel, Pandas, NumPy, Matplotlib, Seaborn, Streamlit, EDA, ETL</p></div><div><strong>Tools &amp; hardware</strong><p>Git, GitHub, Postman, Jupyter, VS Code, Raspberry Pi, GPIO, DHT11</p></div></details>
+</div></section>
+<section id="about" class="section container about">
+ <div><h2>About me<span class="dot">.</span></h2><div class="mini-profile"><img alt="" width="65" height="65" src="assets/profile.jpg" loading="lazy"><div><strong>Danam Laxmikanth</strong><span>Hyderabad, India</span></div></div>
+ <p>I’m Danam Laxmikanth, a full-stack developer in Hyderabad and the founder of L&amp;S Technologies. My work often starts with questions business owners hear every day, like “Which rooms are available?” or “Can we visit the venue?”</p>
+ <p>I build websites and WhatsApp tools that help people find those answers. I’m also studying Computer Science with a focus on Data Science at Malla Reddy College of Engineering.</p>
+ <div class="cv-list" id="resumes"><h3>Download résumés</h3><a href="resumes/Danam_Laxmikanth_MERN_Resume.pdf" download="Danam_Laxmikanth_MERN_Resume.pdf" aria-label="Download MERN full-stack résumé (PDF)"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg> <span>MERN full-stack</span> <small>PDF</small></a><a href="resumes/Danam_Laxmikanth_ML_Resume.pdf" download="Danam_Laxmikanth_ML_Resume.pdf" aria-label="Download ML and data science résumé (PDF)"><svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg> <span>ML &amp; data science</span> <small>PDF</small></a></div></div>
+ <div class="history"><details id="experience" open><summary>Experience <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><ol class="timeline"><li><small>Present</small><div><h4 id="ls-technologies">L&amp;S Technologies</h4><span>Founder &amp; Full-Stack Developer</span><p>I build websites, WhatsApp assistants and QR tools for businesses in and around Hyderabad.</p></div></li><li><small>2026</small><div><h4>Embroidery Store</h4><span>Freelance Full-Stack Developer</span><p>I built and deployed a MERN storefront with product management and WhatsApp ordering.</p></div></li><li><small>Jun 2026</small><div><h4>Cognifyz IT Solutions</h4><span>Data Science Intern</span><p>I cleaned datasets, explored patterns, built visualisations and prepared features for machine learning.</p></div></li><li><small>Jan – Jul 2024</small><div><h4>DRDL, DRDO · Hyderabad</h4><span>Industrial Trainee, Data &amp; Systems Analysis</span><p>I analysed sensor datasets and worked on data pipelines and structured reporting.</p></div></li></ol></details><details id="education"><summary>Education <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><ol class="timeline"><li><small>Exp. Aug 2027</small><div><h4>Malla Reddy College of Engineering</h4><span>B.Tech in Computer Science (Data Science) · CGPA 7.5/10</span></div></li><li><small>Jul 2024</small><div><h4>TKR College of Engineering</h4><span>Diploma in Electronics &amp; Communications · CGPA 7.7/10</span></div></li><li><small>2021</small><div><h4>Sri Sai Grammar High School</h4><span>SSC · CGPA 10/10</span></div></li></ol></details><details id="certs"><summary>Certifications <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><ol class="timeline"><li><small>Infosys</small><div><h4>Infosys Springboard</h4><span>AI-First Software Engineering</span></div></li><li><small>Infosys</small><div><h4>Infosys Springboard</h4><span>OpenAI Generative Pre-trained Models for Developers</span></div></li><li><small>Infosys</small><div><h4>Infosys Springboard</h4><span>Prompt Engineering</span></div></li><li><small>Cognifyz</small><div><h4>Cognifyz IT Solutions</h4><span>Internship Completion Certificate</span></div></li><li><small>DRDO</small><div><h4>DRDL, DRDO</h4><span>Industrial Training Certificate</span></div></li></ol></details></div>
+</section>
+<section class="answers section" id="questions" aria-labelledby="answers-title"><div class="container answers-inner">
+<div><h2 id="answers-title">Quick answers<span class="dot">.</span></h2><p>My background, projects and work at L&amp;S Technologies.</p></div>
+<div class="answers-list">
+<details id="answer-who" open><summary>Who is Danam Laxmikanth?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Danam Laxmikanth is the founder of L&amp;S Technologies and a full-stack developer based in Hyderabad, India. He also uses the name <a href="https://www.linkedin.com/in/laxmikanthdanam/" rel="me noopener" target="_blank">Laxmikanth Danam</a> on LinkedIn.</p></details>
+<details id="answer-company"><summary>What does L&amp;S Technologies build?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>L&amp;S Technologies builds websites, WhatsApp automations and QR tools for businesses. Examples include a <a href="projects/vishwaksen-retreat-convention.html">wedding venue website for Vishwaksen Retreat &amp; Convention</a>, a <a href="projects/aara-crescent.html">private villa website for Aara Crescent</a> and a <a href="projects/msn-qr-reviews.html">QR review page for MSN Resorts &amp; Convention</a>.</p></details>
+<details id="answer-msn-work"><summary>What did Danam build for MSN Resorts &amp; Convention?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Danam built a <a href="projects/msn-resorts.html">guest website</a>, a <a href="projects/msn-whatsapp-automation.html">WhatsApp assistant</a> that answers questions in English, Telugu and Hindi, and a <a href="projects/msn-qr-reviews.html">QR page</a> for reviews and directions. Guests can ask about rooms, day outings or event spaces.</p></details>
+<details id="answer-technical"><summary>Which full-stack and AI projects can I explore?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p><a href="projects/flavorsify.html">Flavorsify</a> and the <a href="projects/embroidery-store.html">embroidery store</a> use React, Node.js, Express and MongoDB. Danam’s AI work includes an <a href="projects/ai-interview-analyzer.html">interview analysis tool</a>, <a href="projects/fall-detection-system.html">fall detection from motion sensors</a> and <a href="projects/traffic-monitoring.html">vehicle tracking with computer vision</a>.</p></details>
+<details id="answer-education-training"><summary>Where does Danam study and where has he trained?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Danam is pursuing a B.Tech in Computer Science (Data Science) at Malla Reddy College of Engineering, with graduation expected in August 2027. He trained at DRDL, DRDO in Hyderabad and completed a data science internship at Cognifyz IT Solutions.</p></details>
+<details id="answer-get-in-touch"><summary>How can I contact Danam or get his résumé?<svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Use the <a href="#contact">email or WhatsApp links</a> to discuss a project or role. The <a href="#resumes">résumé section</a> has separate PDF downloads for MERN full-stack development and machine learning and data science.</p></details>
+</div></div></section>
+</main>
+<footer id="contact"><div class="container">
+ <div class="contact-body"><div><span class="availability"><span></span>Available for work</span><h2>Let’s talk<span class="dot">.</span></h2><p>Open to freelance projects, internships and full-time roles.</p></div>
+ <div class="contact-links"><div class="contact-mail"><a class="" href="mailto:laxmikanthbunny19@gmail.com">laxmikanthbunny19@gmail.com</a><button type="button" class="copy" aria-label="Copy email address"><svg class="icon i-clip" aria-hidden="true"><use href="#i-clip"/></svg></button></div><span class="copied" role="status"></span>
+ <div class="row"><a class="btn" href="https://wa.me/917780646402" target="_blank" rel="noopener noreferrer"><svg class="icon i-whatsapp" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</a><a class="number" href="tel:+917780646402">+91 77806 46402</a></div></div></div>
+ <div class="end"><div><a class="logo" href="#home" aria-label="Danam Laxmikanth, home"><svg viewBox="0 0 68 40" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 2h15a18 18 0 1 1 0 36H1zm9.7 8.6v18.8H16a9.4 9.4 0 0 0 0-18.8ZM36 2h9.7v27.3H56V38H36Z"/><circle cx="62.7" cy="33.4" r="4.95" fill="var(--accent)"/></svg></a><span>© <span id="year">2026</span> Danam Laxmikanth</span></div><div><a class="" href="https://www.linkedin.com/in/laxmikanthdanam/" target="_blank" rel="me noopener noreferrer"><svg class="icon i-in" aria-hidden="true"><use href="#i-in"/></svg> LinkedIn</a><a class="" href="https://github.com/laxmikanth-gh" target="_blank" rel="me noopener noreferrer"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a></div><a class="back-top" aria-label="Back to top" href="#home">Back to top</a></div></div>
+</footer>
+</body></html>

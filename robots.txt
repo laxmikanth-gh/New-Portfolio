@@ -1,0 +1,10 @@
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://newportfolio-nine-beta.vercel.app/sitemap.xml
