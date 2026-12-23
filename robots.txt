@@ -7,4 +7,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://newportfolio-nine-beta.vercel.app/sitemap.xml
+Sitemap: https://laxmikanth-danam.vercel.app/sitemap.xml
